@@ -1,0 +1,210 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ThreadDemo",
+            "request": "launch",
+            "mainClass": "ThreadDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Thread",
+            "request": "launch",
+            "mainClass": "Thread",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "TextFieldExample",
+            "request": "launch",
+            "mainClass": "TextFieldExample",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "MenuDemo",
+            "request": "launch",
+            "mainClass": "MenuDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "JFrameDemo",
+            "request": "launch",
+            "mainClass": "JFrameDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "ListDemo",
+            "request": "launch",
+            "mainClass": "ListDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "ThreadPriorityDemo",
+            "request": "launch",
+            "mainClass": "ThreadPriorityDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "MultiErrorHandlingDemo",
+            "request": "launch",
+            "mainClass": "MultiErrorHandlingDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "TryCatchFinallyDemo",
+            "request": "launch",
+            "mainClass": "TryCatchFinallyDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "UserDefinedExceptionDemo1",
+            "request": "launch",
+            "mainClass": "UserDefinedExceptionDemo1",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionHandlingDemo",
+            "request": "launch",
+            "mainClass": "ExceptionHandlingDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "BankThrowDemo",
+            "request": "launch",
+            "mainClass": "BankThrowDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "main",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "InterfaceDemo",
+            "request": "launch",
+            "mainClass": "InterfaceDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "AbstractDemo",
+            "request": "launch",
+            "mainClass": "AbstractDemo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Vector",
+            "request": "launch",
+            "mainClass": "Vector",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "CountChar",
+            "request": "launch",
+            "mainClass": "CountChar",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Array_Demo",
+            "request": "launch",
+            "mainClass": "Array_Demo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Add",
+            "request": "launch",
+            "mainClass": "Add",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Employee",
+            "request": "launch",
+            "mainClass": "Employee",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "MaxMin",
+            "request": "launch",
+            "mainClass": "MaxMin",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "OurCircle",
+            "request": "launch",
+            "mainClass": "OurCircle",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Operator",
+            "request": "launch",
+            "mainClass": "Operator",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "MyCircle",
+            "request": "launch",
+            "mainClass": "MyCircle",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Demo",
+            "request": "launch",
+            "mainClass": "Demo",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Check",
+            "request": "launch",
+            "mainClass": "Check",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "StudentResult",
+            "request": "launch",
+            "mainClass": "StudentResult",
+            "projectName": "Java_Practicals_91a04799"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
